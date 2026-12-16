@@ -3,6 +3,7 @@
 .claude-plugin/plugin.json
 .cursor-plugin/plugin.json
 CHANGELOG.md
+assets/icon.png
 openclaw.extension.mjs
 openclaw.plugin.json
 package.json
