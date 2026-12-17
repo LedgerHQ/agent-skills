@@ -29,7 +29,37 @@ npx skills add ledgerhq/agent-skills -s ledger-dmk-implementation dmk-intent-voc
 npx skills add -g LedgerHQ/developer-ai-skills -s wallet-cli-usage
 ```
 
+### wallet-cli plugin for Claude Code and Codex
+
+This repository is also a Claude Code and Codex plugin marketplace named `ledger`. Its `ledger` plugin installs the `wallet-cli-usage` skill: install it this way or with `npx skills add`, not both, or the agent loads two copies.
+
+Claude Code 2.1.292 or later:
+
+```bash
+claude plugin install ledger --marketplace LedgerHQ/agent-skills
+```
+
+Inside a session on Claude Code 2.1.275 or later, run `/plugin install ledger --marketplace LedgerHQ/agent-skills` instead. On older versions, add the marketplace first:
+
+```bash
+claude plugin marketplace add LedgerHQ/agent-skills
+claude plugin install ledger@ledger
+```
+
+Codex:
+
+```bash
+codex plugin marketplace add LedgerHQ/agent-skills
+codex plugin add ledger@ledger
+```
+
+## License
+
+The skills in this repository, wallet-cli and the Agent Intent SDK are released under the Apache License 2.0 ([LICENSE](LICENSE)). Ledger Wallet is released under the MIT License.
+
 ## Legal Notice
+
+Terms of use: the [Ledger Agent Intent Terms of Use](https://shop.ledger.com/pages/ledger-agent-intent-terms-of-use) and the [Ledger Wallet Terms of Use](https://shop.ledger.com/pages/ledger-live-terms-of-use). Privacy: the [Ledger Privacy Policy](https://www.ledger.com/privacy-policy). For more information, refer to this [disclaimer](https://developers.ledger.com/docs/ai-tools/overview#important-legal-notice).
 
 These AI skills are provided by Ledger SAS as a developer resource to accelerate integration with Ledger products. They are provided "as is," without warranty of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, or non-infringement.
 
